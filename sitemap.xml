@@ -22,4 +22,9 @@
 <image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-vedanta-college-awareness-programme.jpg</image:loc></image:image>
 <image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-karyakartas-bharat-mata.jpg</image:loc></image:image>
 </url>
+<url>
+<loc>https://gurukiran-shetty-abvp-raichur.vercel.app/guru-kiran-shetty-abvp-raichur-profile.pdf</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>
