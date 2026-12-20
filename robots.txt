@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gurukiran-shetty-abvp-raichur.vercel.app/sitemap.xml
