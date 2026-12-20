@@ -1,12 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://gurukiran-shetty-abvp-raichur.vercel.app/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/p-gurukiran-shetty-abvp-raichur-district-convener.jpg</image:loc>
-      <image:title>P. Gurukiran Shetty, ABVP Raichur District Convener, Raichur, Karnataka</image:title>
-    </image:image>
-  </url>
+<url>
+<loc>https://gurukiran-shetty-abvp-raichur.vercel.app/</loc>
+<changefreq>weekly</changefreq>
+<priority>1.0</priority>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/p-gurukiran-shetty-abvp-raichur-district-convener.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-logo.png</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-rally-guru-kiran-shetty.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/guru-kiran-shetty-felicitation-abvp-raichur.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-group-bharat-mata.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-group-saraswati-vivekananda.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-karnataka-uttar-44th-state-conference-raichur.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-girl-students-banner.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/vedanta-degree-college-abvp-raichur-menstrual-hygiene-programme.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/vedanta-degree-college-abvp-raichur-programme-plant-watering.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/vedanta-degree-college-abvp-raichur-vivekananda-portrait.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/guru-kiran-shetty-abvp-flags.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/guru-kiran-shetty-abvp-raichur-banner-students.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-student-issues-gathering.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-students-discussion.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-vedanta-college-awareness-programme.jpg</image:loc></image:image>
+<image:image><image:loc>https://gurukiran-shetty-abvp-raichur.vercel.app/abvp-raichur-karyakartas-bharat-mata.jpg</image:loc></image:image>
+</url>
 </urlset>
